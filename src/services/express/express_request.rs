@@ -183,10 +183,6 @@ impl MpesaExpressBuilder<'_> {
             ));
         }
 
-        if let Some(phone_number) = self.phone_number {
-            phone_number.validate()?;
-        }
-
         Ok(())
     }
 }
